@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pricing – Laundry & Dry Cleaning | LaundryPro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Roboto', sans-serif; background: #f8f9fa; color: #333; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }  
+
+    header { background: #fff; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 8px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+    .logo { font-size: 1.8rem; font-weight: 700; color: #007bff; }
+    nav { display: flex; gap: 20px; }
+    nav a { font-weight: 500; color: #333; padding: 8px; border-radius: 4px; transition: 0.3s; }
+    nav a:hover { background: #007bff; color: #fff; }
+
+    section { padding: 60px 20px; }
+    section h2 { text-align: center; font-size: 2.5rem; color: #222; margin-bottom: 50px; font-weight: 700; }
+
+    .pricing-container { max-width: 1100px; margin: 0 auto; }
+
+    .price-category { margin-bottom: 60px; }
+    .price-category h3 {
+      font-size: 1.8rem;
+      color: #007bff;
+      margin-bottom: 25px;
+      border-left: 6px solid #007bff;
+      padding-left: 12px;
+    }
+
+    .price-table { width: 100%; border-collapse: collapse; border-radius: 8px; overflow: hidden; }
+    .price-table th, .price-table td { padding: 14px 16px; text-align: left; }
+    .price-table th {
+      background-color: #007bff; color: #fff; font-weight: 500; font-size: 1rem;
+    }
+    .price-table tr:nth-child(even) { background-color: #f9f9f9; }
+    .price-table tr:hover { background-color: #eef5ff; transition: 0.3s; }
+    .price-table .item { font-weight: 500; }
+    .price-table .price { color: #007bff; font-weight: 600; }
+    .add-cart {
+      background: #28a745;
+      color: #fff;
+      padding: 6px 12px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: background 0.3s;
+    }
+    .add-cart:hover { background: #218838; }
+
+    /* Other Option Form */
+    .other-option {
+      margin-top: 40px;
+      padding: 25px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .other-option h3 {
+      margin-bottom: 15px;
+      color: #007bff;
+    }
+    .other-option label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: 500;
+    }
+    .other-option input,
+    .other-option textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      font-size: 1rem;
+      margin-bottom: 15px;
+    }
+    .other-option textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+    .other-option button {
+      background: #007bff;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .other-option button:hover {
+      background: #0056b3;
+    }
+
+    .btn-book {
+      display: inline-block; margin-top: 30px;
+      background: #007bff; color: #fff; padding: 12px 28px;
+      border-radius: 5px; font-size: 1rem;
+      transition: background 0.3s;
+    }
+    .btn-book:hover { background: #0056b3; }
+
+    footer { background: #222; color: #ccc; text-align: center; padding: 30px 20px; margin-top: 60px; }
+    footer a { color: #ccc; text-decoration: underline; }
+
+    @media (max-width: 768px) {
+      header { flex-direction: column; align-items: flex-start; }
+      nav { margin-top: 10px; flex-wrap: wrap; }
+      section h2 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">LaundryPro</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="pricing.html" class="active">Pricing</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- PRICING -->
+  <section>
+    <h2>Pricing & Services</h2>
+    <div class="pricing-container">
+
+      <!-- Laundry / Wash & Fold -->
+      <div class="price-category">
+        <h3>Laundry / Wash & Fold</h3>
+        <table class="price-table">
+          <thead>
+            <tr><th>Item</th><th>Price (₹)</th><th></th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="item">T-Shirt / Shirt</td><td class="price">80</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Trousers / Jeans</td><td class="price">120</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Kurta / Suit Piece</td><td class="price">150</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Bedsheet</td><td class="price">200</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Blanket</td><td class="price">300</td><td><button class="add-cart">Add to Cart</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Dry Cleaning -->
+      <div class="price-category">
+        <h3>Dry Cleaning</h3>
+        <table class="price-table">
+          <thead>
+            <tr><th>Item</th><th>Price (₹)</th><th></th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="item">Formal Shirt</td><td class="price">100</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Suit (2-piece)</td><td class="price">500</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Jacket / Coat</td><td class="price">450</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Dress / Gown</td><td class="price">300</td><td><button class="add-cart">Add to Cart</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Ironing / Press -->
+      <div class="price-category">
+        <h3>Ironing / Press</h3>
+        <table class="price-table">
+          <thead>
+            <tr><th>Item</th><th>Price (₹)</th><th></th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="item">Shirt / Top</td><td class="price">25</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Trousers</td><td class="price">40</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Saree</td><td class="price">120</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Blazer</td><td class="price">80</td><td><button class="add-cart">Add to Cart</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Shoe Laundry -->
+      <div class="price-category">
+        <h3>Shoe Laundry</h3>
+        <table class="price-table">
+          <thead>
+            <tr><th>Item</th><th>Price (₹)</th><th></th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="item">Sports Shoes (per pair)</td><td class="price">400</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Leather Shoes (per pair)</td><td class="price">600</td><td><button class="add-cart">Add to Cart</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Bag Cleaning -->
+      <div class="price-category">
+        <h3>Bag Cleaning</h3>
+        <table class="price-table">
+          <thead>
+            <tr><th>Item</th><th>Price (₹)</th><th></th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="item">Handbag</td><td class="price">500</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Backpack</td><td class="price">700</td><td><button class="add-cart">Add to Cart</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Stain Removal -->
+      <div class="price-category">
+        <h3>Stain Removal</h3>
+        <table class="price-table">
+          <thead>
+            <tr><th>Type</th><th>Extra Charge (₹)</th><th></th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="item">Oil / Grease</td><td class="price">+50</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Wine / Coffee</td><td class="price">+100</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Ink</td><td class="price">+120</td><td><button class="add-cart">Add to Cart</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Premium / Bulk -->
+      <div class="price-category">
+        <h3>Premium / Bulk Items</h3>
+        <table class="price-table">
+          <thead>
+            <tr><th>Item</th><th>Price (₹)</th><th></th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="item">Carpet / Rug (per sq ft)</td><td class="price">20</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Curtains (Long)</td><td class="price">300</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Sleeping Bag</td><td class="price">400</td><td><button class="add-cart">Add to Cart</button></td></tr>
+            <tr><td class="item">Duvet / Quilt</td><td class="price">350</td><td><button class="add-cart">Add to Cart</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Other / Custom Request -->
+      <div class="other-option">
+        <h3>Other Item / Custom Request</h3>
+        <form action="checkout.html." method="get">
+          <label for="product">Describe your product:</label>
+          <input type="text" id="product" name="product" placeholder="e.g. Leather Bag, Silk Scarf" required>
+          
+          <label for="stain">Type of stain (if any):</label>
+          <textarea id="stain" name="stain" placeholder="e.g. Ink stain, Oil mark, Wine spill..."></textarea>
+          
+          <button type="submit">Proceed to Checkout</button>
+        </form>
+      </div>
+
+      <!-- Main Checkout Button -->
+      <div style="text-align: center; margin-top: 30px;">
+        <a href="checkout.html" class="btn-book">Proceed to Checkout</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 LaundryPro | <a href="mailto:support@laundrypro.in">support@laundrypro.in</a></p>
+  </footer>
+
+  <script>
+  // Initialize cart from localStorage if exists
+  const cart = JSON.parse(localStorage.getItem('laundryCart')) || [];
+
+  function updateCartStorage() {
+    localStorage.setItem('laundryCart', JSON.stringify(cart));
+  }
+
+  // Add items to cart
+  document.querySelectorAll('.add-cart').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const row = this.closest('tr');
+      const item = row.querySelector('.item').innerText;
+      const priceText = row.querySelector('.price').innerText.replace('₹','').replace('+','');
+      const price = parseFloat(priceText);
+      cart.push({ item, price });
+      updateCartStorage();
+      alert(item + " added to cart!");
+    });
+  });
+
+  // Pass cart to checkout on button click
+  const checkoutBtn = document.querySelector('.btn-book');
+  checkoutBtn.addEventListener('click', function(e) {
+    e.preventDefault();
+    // Redirect to checkout page
+    window.location.href = 'checkout.html';
+  });
+</script>
+
+
+</body>
+</html>  

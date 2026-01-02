@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Services | LaundryPro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Roboto', sans-serif; background: #f5f6f8; color: #333; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    header {
+      background: #fff; padding: 20px 40px; display: flex;
+      justify-content: space-between; align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      position: sticky; top: 0; z-index: 1000;
+    }
+    .logo { font-size: 1.8rem; font-weight: 700; color: #007bff; }
+    nav { display: flex; gap: 25px; }
+    nav a {
+      font-weight: 500; padding: 8px 12px; border-radius: 4px;
+      transition: background 0.3s, color 0.3s;
+    }
+    nav a:hover { background: #007bff; color: #fff; }
+
+    .banner {
+      height: 500px; display: flex; justify-content: center; align-items: center;
+      color: white; text-align: center;
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url('https://www.eastgatelaundromat.com/media/0fahliab/pd-banner.png?anchor=center&mode=pad&width=1920&format=webp&quality=80')
+        no-repeat center/cover;
+    }
+    .banner h1 { font-size: 2.8rem; }
+
+    section { padding: 60px 20px; max-width: 1200px; margin: auto; }
+    section h2 {
+      font-size: 2.4rem; margin-bottom: 30px; text-align: center; color: #222;
+    }
+
+    .services-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    .service-card {
+      background: #fff; border-radius: 10px; overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+      display: flex; flex-direction: column;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+    .service-card .img-wrap { height: 180px; overflow: hidden; }
+    .service-card .img-wrap img {
+      width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s;
+    }
+    .service-card:hover .img-wrap img { transform: scale(1.05); }
+    .service-card .content {
+      padding: 20px; flex: 1; display: flex; flex-direction: column;
+    }
+    .service-card h3 { color: #007bff; margin-bottom: 12px; font-size: 1.4rem; }
+    .service-card p { color: #555; flex: 1; margin-bottom: 18px; font-size: 0.95rem; }
+    .service-card .btn {
+      align-self: start; background: #007bff; color: #fff;
+      padding: 10px 20px; border-radius: 5px; font-size: 0.95rem;
+      transition: background 0.3s;
+    }
+    .service-card .btn:hover { background: #0056b3; }
+
+    footer {
+      background: #222; color: #ccc; text-align: center; padding: 30px 20px; margin-top: 60px;
+    }
+    footer a { color: #ccc; text-decoration: underline; }
+
+    @media (max-width: 768px) {
+      nav { flex-wrap: wrap; justify-content: center; }
+      .banner h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">Srishti Dyers & DryCleaners</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- BANNER -->
+  <div class="banner"><h1>Our Services</h1></div>
+
+  <!-- SERVICES -->
+  <section>
+    <h2>What We Provide</h2>
+    <div class="services-grid">
+
+      <!-- Wash & Fold -->
+      <div class="service-card">
+        <div class="img-wrap">
+          <img src="https://www.washandfoldpros.com/media/5jln0nde/wash-and-fold-in-action-sweaters-1800x900.png?rxy=0.7221400664023615,0.500630103406011&width=600&height=400&v=1db2cb595155eb0&format=webp&quality=45" alt="Wash & Fold">
+        </div>
+        <div class="content">
+          <h3>Wash & Fold</h3>
+          <p>Everyday wear washed, dried, and folded with gentle detergents & softeners.</p>
+          <a href="pricing.html" class="btn">See Pricing</a>
+        </div>
+      </div>
+
+      <!-- Dry Cleaning -->
+      <div class="service-card">
+        <div class="img-wrap">
+          <img src="https://paramatex.com/wp-content/uploads/2023/05/paramatex-dry-cleaning.jpg" alt="Dry Cleaning">
+        </div>
+        <div class="content">
+          <h3>Dry Cleaning</h3>
+          <p>Premium solvent-based cleaning for delicate fabrics and formal wear.</p>
+          <a href="pricing.html" class="btn">See Pricing</a>
+        </div>
+      </div>
+
+      <!-- Ironing -->
+      <div class="service-card">
+        <div class="img-wrap">
+          <img src="https://taperedmenswear.com/cdn/shop/articles/Guide_to_Ironing_a_Shirt_01.jpg?v=1587026376" alt="Ironing & Press">
+        </div>
+        <div class="content">
+          <h3>Ironing & Press</h3>
+          <p>Wrinkle-free finishing for shirts, trousers, sarees, and more.</p>
+          <a href="pricing.html" class="btn">See Pricing</a>
+        </div>
+      </div>
+
+      <!-- Stream Press -->
+      <div class="service-card">
+        <div class="img-wrap">
+          <img src="https://black-and-white.co.in/wp-content/uploads/2024/04/what-is-dry-cleaning.jpg" alt="Stream Press">
+        </div>
+        <div class="content">
+          <h3>Stream Press</h3>
+          <p>Gentle steam pressing to keep your clothes fresh and fabric-friendly.</p>
+          <a href="pricing.html" class="btn">See Pricing</a>
+        </div>
+      </div>
+
+      <!-- Darning & Mending -->
+      <div class="service-card">
+        <div class="img-wrap">
+          <img src="https://i.ytimg.com/vi/zgOWx7SCaCk/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGGUgUChAMA8=&rs=AOn4CLCK8cB7uNNSqbWiLbkFs7DTRxfTFw" alt="Darning & Mending">
+        </div>
+        <div class="content">
+          <h3>Darning & Mending</h3>
+          <p>Expert repair for torn clothes, loose buttons, and minor stitching fixes.</p>
+          <a href="pricing.html" class="btn">See Pricing</a>
+        </div>
+      </div>
+
+      <!-- Premium & Bulk Items -->
+      <div class="service-card">
+        <div class="img-wrap">
+          <img src="https://handknotted.com/blog/wp-content/uploads/2020/10/rug-cleaning.jpeg" alt="Premium & Bulk Items">
+        </div>
+        <div class="content">
+          <h3>Premium & Bulk Items</h3>
+          <p>Carpets, curtains, blankets, and duvets with extra care and deep cleaning.</p>
+          <a href="pricing.html" class="btn">See Pricing</a>
+        </div>
+      </div>
+
+      <!-- Shoe Laundry -->
+      <div class="service-card">
+        <div class="img-wrap">
+          <img src="https://thelaundrywalas.com/assets/image/laundry-shoe-delivery.webp" alt="Shoe Laundry">
+        </div>
+        <div class="content">
+          <h3>Shoe Laundry</h3>
+          <p>Restore sneakers, sports shoes, and leather footwear with professional care.</p>
+          <a href="pricing.html" class="btn">See Pricing</a>
+        </div>
+      </div>
+
+      <!-- Bag Cleaning -->
+      <div class="service-card">
+        <div class="img-wrap">
+          <img src="https://tumbledry.in/wp-content/uploads/2022/05/10-steps-to-clean-leather-bag-at-home-1024x600.jpg" alt="Bag Cleaning">
+        </div>
+        <div class="content">
+          <h3>Bag Cleaning</h3>
+          <p>Specialized cleaning for handbags, backpacks, and leather purses.</p>
+          <a href="pricing.html" class="btn">See Pricing</a>
+        </div>
+      </div>
+
+      <!-- Stain Removal -->
+      <div class="service-card">
+        <div class="img-wrap">
+          <img src="https://spotlesswasche.com/wp-content/uploads/2021/06/Stain-Removl.webp" alt="Stain Removal">
+        </div>
+        <div class="content">
+          <h3>Stain Removal</h3>
+          <p>Tough stain treatment for wine, ink, grease, and food marks.</p>
+          <a href="pricing.html" class="btn">See Pricing</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+
+    <p>&copy; 2025 Srishti Dyers & Drycleaners | </a></p>
+  </footer>
+
+</body>
+</html>

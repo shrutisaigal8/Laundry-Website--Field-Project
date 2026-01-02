@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Order Success – LaundryPro</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'Roboto', sans-serif; background: #f8f9fa; color: #333; text-align: center; padding: 60px 20px; }
+  .success-container { background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); max-width: 500px; margin: 0 auto; }
+  h1 { color: #28a745; font-size: 2.2rem; margin-bottom: 20px; }
+  p { font-size: 1.1rem; margin-bottom: 15px; }
+  .highlight { font-weight: 700; color: #007bff; }
+  .btn-home { display: inline-block; margin-top: 25px; padding: 12px 28px; background: #007bff; color: #fff; border-radius: 5px; text-decoration: none; transition: background 0.3s; }
+  .btn-home:hover { background: #0056b3; }
+</style>
+</head>
+<body>
+  <div class="success-container">
+    <h1>✅ Order Placed Successfully!</h1>
+    <p>Hello <span class="highlight" id="customer-name">John Doe</span>, your order has been received.</p>
+    <p>Transaction ID: <span class="highlight" id="transaction-id">TXN123456</span></p>
+    <p>Estimated Delivery: <span class="highlight" id="delivery-date"></span></p>
+    <p>Thank you for choosing LaundryPro!</p>
+    <a href="index.html" class="btn-home">Back to Home</a>
+  </div>
+
+  <script>
+    // Generate delivery date (2 days from now)
+    const deliveryDate = new Date();
+    deliveryDate.setDate(deliveryDate.getDate() + 2);
+    const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute:'2-digit' };
+    document.getElementById('delivery-date').innerText = deliveryDate.toLocaleDateString('en-US', options);
+
+    // Example: Replace with dynamic data later
+    document.getElementById('customer-name').innerText = localStorage.getItem("customerName") || "John Doe";
+    document.getElementById('transaction-id').innerText = localStorage.getItem("transactionId") || "TXN123456";
+
+    // Optional: Clear cart after successful order
+    localStorage.removeItem("laundryCart");
+  </script>
+</body>
+</html>

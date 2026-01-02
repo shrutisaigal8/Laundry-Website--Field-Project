@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book a Pickup | LaundryPro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Roboto', sans-serif; background: #f8f9fa; color: #333; line-height: 1.6; }
+    header { background: #fff; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 8px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+    .logo { font-size: 1.8rem; font-weight: 700; color: #007bff; }
+    nav { display: flex; gap: 20px; }
+    nav a { font-weight: 500; color: #333; padding: 8px; border-radius: 4px; transition: 0.3s; }
+    nav a:hover { background: #007bff; color: #fff; }
+    section { padding: 60px 20px; max-width: 600px; margin: auto; }
+    section h2 { text-align: center; font-size: 2.5rem; color: #222; margin-bottom: 40px; font-weight: 700; }
+    form { background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 6px 18px rgba(0,0,0,0.08); }
+    label { display: block; margin: 15px 0 5px; font-weight: 500; }
+    input, textarea, select { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem; margin-bottom: 15px; }
+    textarea { resize: vertical; min-height: 100px; }
+    button { background: #007bff; color: white; padding: 12px 25px; border: none; border-radius: 5px; font-size: 1rem; cursor: pointer; transition: 0.3s; }
+    button:hover { background: #0056b3; }
+    footer { background: #222; color: #ccc; text-align: center; padding: 30px 20px; margin-top: 60px; }
+    footer a { color: #ccc; text-decoration: underline; }
+    @media (max-width: 768px) { header { flex-direction: column; align-items: flex-start; } nav { margin-top: 10px; flex-wrap: wrap; } section h2 { font-size: 2rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">LaundryPro</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Book a Pickup</h2>
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="John Doe" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="john@example.com" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="+91 9876543210" required>
+
+      <label for="address">Pickup Address</label>
+      <textarea id="address" name="address" placeholder="Full address with pin code" required></textarea>
+
+      <label for="datetime">Preferred Pickup Date & Time</label>
+      <input type="datetime-local" id="datetime" name="datetime" required>
+
+      <label for="notes">Additional Notes (e.g., Type of Stain or Product)</label>
+      <textarea id="notes" name="notes" placeholder="Any special instructions or product details"></textarea>
+
+      <button type="submit">Submit Pickup Request</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 LaundryPro | <a href="mailto:support@laundrypro.in">support@laundrypro.in</a></p>
+  </footer>
+
+  <script>
+    function getQueryParams() {
+      const params = {};
+      const queryString = window.location.search.substring(1);
+      const pairs = queryString.split("&");
+      for (const pair of pairs) {
+        const [key, value] = pair.split("=");
+        if (key) params[key] = decodeURIComponent(value || "");
+      }
+      return params;
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = getQueryParams();
+      if (params.product) document.getElementById('notes').value = params.product;
+      if (params.stain) {
+        document.getElementById('notes').value += params.stain ? ` | Stain: ${params.stain}` : '';
+      }
+    });
+  </script>
+</body>
+</html>
